@@ -1,0 +1,46 @@
+Python 3.8 or higher is recommended.
+The following Python libraries are required to run the notebook:
+torch
+transformers
+datasets
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
+networkx
+rouge-score
+
+It is recommended to use a virtual environment.
+How to Run the Project
+Launch Jupyter Notebook
+
+Navigate to the project folder and run:
+jupyter notebook
+
+Open the Notebook
+
+Open the following file inside Jupyter:
+proj (1).ipynb
+
+Execute the Notebook
+
+Run the cells sequentially from top to bottom
+
+Some models may take time to load depending on system resources
+
+If running on CPU, execution may be slower.
+
+Models & Techniques Used:
+
+The notebook includes implementations of:
+
+TF-IDF + Cosine Similarity (Extractive Summarization)
+
+Encoder-Decoder Transformer Models
+
+Causal Language Models
+
+Embedding-based Similarity Methods
+
+ROUGE Evaluation Metrics (ROUGE-1, ROUGE-2, ROUGE-L)
